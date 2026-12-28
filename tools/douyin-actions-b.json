@@ -1,0 +1,250 @@
+{
+ "steps": [
+  {
+   "id": "feed-tap",
+   "name": "Feed 点击自绘入口进入详情",
+   "scene": "feed",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.79
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  },
+  {
+   "id": "start",
+   "name": "详情标题页开始",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.04
+    }
+   }
+  },
+  {
+   "id": "comms",
+   "name": "切换到频道页",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.923
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.03
+    }
+   }
+  },
+  {
+   "id": "chat",
+   "name": "点击快捷消息发送首句",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.2,
+    "y": 0.79
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.1,
+     "width": 0.92,
+     "height": 0.8,
+     "min_fraction": 0.01
+    }
+   }
+  },
+  {
+   "id": "terminal",
+   "name": "回到终端页",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.17,
+    "y": 0.923
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.03
+    }
+   }
+  },
+  {
+   "id": "sync",
+   "name": "点击 /sync 进入第一章",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.27,
+    "y": 0.865
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.03
+    }
+   }
+  },
+  {
+   "id": "cache",
+   "name": "打开缓存页",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.83,
+    "y": 0.923
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.03
+    }
+   }
+  },
+  {
+   "id": "doc",
+   "name": "打开首份缓存文档",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.23
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.04
+    }
+   }
+  },
+  {
+   "id": "docclose",
+   "name": "关闭文档阅读器",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.85,
+    "y": 0.156
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.04
+    }
+   }
+  },
+  {
+   "id": "terminal2",
+   "name": "回到终端页",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.17,
+    "y": 0.923
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.03
+    }
+   }
+  },
+  {
+   "id": "north1",
+   "name": "向北走",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.17,
+    "y": 0.865
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.01
+    }
+   }
+  },
+  {
+   "id": "north2",
+   "name": "再次向北走",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.17,
+    "y": 0.865
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.01
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,250 @@
+{
+ "steps": [
+  {
+   "id": "feed-tap",
+   "name": "Feed 点击自绘入口进入详情",
+   "scene": "feed",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.79
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "scene": "detail"
+   }
+  },
+  {
+   "id": "start",
+   "name": "详情标题页开始",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.5,
+    "y": 0.73
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.04
+    }
+   }
+  },
+  {
+   "id": "sync",
+   "name": "序章点击 /sync 指令",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.27,
+    "y": 0.865
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.03
+    }
+   }
+  },
+  {
+   "id": "north1",
+   "name": "第一章向北走 1",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.17,
+    "y": 0.865
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.003
+    }
+   }
+  },
+  {
+   "id": "north2",
+   "name": "第一章向北走 2",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.17,
+    "y": 0.865
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.003
+    }
+   }
+  },
+  {
+   "id": "north3",
+   "name": "第一章向北走 3",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.17,
+    "y": 0.865
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.01
+    }
+   }
+  },
+  {
+   "id": "door",
+   "name": "点击铁门打开密码盘",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.87,
+    "y": 0.865
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.04
+    }
+   }
+  },
+  {
+   "id": "k3",
+   "name": "密码盘输入 3",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.725,
+    "y": 0.438
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.2,
+     "y": 0.15,
+     "width": 0.6,
+     "height": 0.6,
+     "min_fraction": 0.002
+    }
+   }
+  },
+  {
+   "id": "k1",
+   "name": "密码盘输入 1",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.27,
+    "y": 0.438
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.2,
+     "y": 0.15,
+     "width": 0.6,
+     "height": 0.6,
+     "min_fraction": 0.002
+    }
+   }
+  },
+  {
+   "id": "k9",
+   "name": "密码盘输入 9",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.725,
+    "y": 0.58
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.2,
+     "y": 0.15,
+     "width": 0.6,
+     "height": 0.6,
+     "min_fraction": 0.002
+    }
+   }
+  },
+  {
+   "id": "kok",
+   "name": "确认密码 319 打开铁门",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.725,
+    "y": 0.652
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.02
+    }
+   }
+  },
+  {
+   "id": "cache",
+   "name": "进入缓存页查看线索",
+   "scene": "detail",
+   "canvas_point": {
+    "x": 0.83,
+    "y": 0.923
+   },
+   "gesture": {
+    "type": "tap"
+   },
+   "expect": {
+    "region_change": {
+     "x": 0.04,
+     "y": 0.06,
+     "width": 0.92,
+     "height": 0.86,
+     "min_fraction": 0.02
+    }
+   }
+  }
+ ]
+}

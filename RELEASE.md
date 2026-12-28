@@ -67,3 +67,18 @@
 | 平台 | 状态（已发布/送审中/需用户操作/不适合） | 账号/主体 | 包或链接 | 审核状态 / 备注 | 时间 |
 | --- | --- | --- | --- | --- | --- |
 | （待发布助理填写） | | | | | |
+
+### 2026-12-28 全平台发布记录（发布助理）
+
+| 平台 | 状态（已发布/送审中/需用户操作/不适合） | 账号/主体 | 包或链接 | 审核状态 / 备注 | 时间 |
+| --- | --- | --- | --- | --- | --- |
+| GitHub 开源 | ✅ 已开源（MIT） | FunkyGod | https://github.com/FunkyGod/endless-online | 源码/素材/测试/发布工具/文档已脱敏并推送；AI 美术来源已注明 | 2026-12-28 |
+| Cloudflare Pages | ✅ 已上线 | Cloudflare `10be1d93655424fcd323ee3b7b65da2c` | https://endless.funkygod.vip ｜ https://endless-online.pages.dev | GitHub `main` 自动构建部署 success；HTTP 200、标题正确、无外链 | 2026-12-28 |
+| TapTap Play | ✅ 已上线 | 古妞妞（993） | https://play.taptap.com/p/hex6bj-endless-online （game `u-hmnz3x6nev`，code `hex6bj`，快照 `0641e410c00d9510e2c1`） | `check` 3 条非阻断提示；`publish_game(public:true)` 成功 `status=live`；公开页 HTTP 200 | 2026-12-28 14:18 |
+| TapTap 开发者平台 | ⛔ 提审被首发额度阻塞（未送审/未上线） | 猫咪不吃愚的taptap工作室（588792） | app `1225126`，资料版本 `V-20261228`（draft），资料页 https://developer.taptap.cn/v3/588792/app/1225126/store/update | H5 包 `publish/taptap-platform/endless-h5.zip`（1,369,432 B；h5VersionId `1025916`、h5PackageId `402306`、artifactId `456354`）；图标/横版/方图/6 截图/27.5s 实机录屏（videoId `6377969`）已保存；隐私（audit 50991）、AI 声明（546320）、适龄 16+（546320）均已 approved；precheck passed（blockers=[]）；submit-review 返回 422 首发额度不足（滚动 168 小时最多首次发布 10 款），待额度窗口恢复后重试 | 2026-12-28 14:50 |
+| 小红书小工具 | 🕒 已送审·审核中 | redapp `thirdAgent` | appId `6b31ff80261c1b00159edc31` v1.0.0；ZIP `publish/endless-online-xhs-1.0.0.zip`（1,369,329 B，md5 `49c97b9136f730db05132226c29a1b55`） | `audit_artifact.py` PASS（41 文件 0 warning）；上传→预览→按授权直接 submit --confirm；`status=1`「审核中」、rejectReason 空 | 2026-12-28 14:20 |
+| 抖音小站 | ✅ 已投稿（审核中） | 抖音账号（CLI 已登录） | task_id `7724205745377610534`，app_id `tt84a1f21c1b89f32c21`，v0.0.1；https://creator.douyin.com/doubridge/?task_id=7724205745377610534 | Canvas 2D 适配（复用原剧情状态机，静音、云存档、Feed/Detail）；check 0 error；动作用例 A/B 双 DPR + 详情冷启动通过；首屏样式校验通过；门户确认协议并点击发布到抖音；status 回读 `publish_status=2`「已投稿」，published_at 2026-12-28T06:59:48.009Z | 2026-12-28 14:59 |
+| B站 Toy | ⏭️ 按用户要求不发布 | — | — | 2026-12-27 用户明确「B站 Toy 暂不发布任何游戏」：未适配、未登录、未授权、未提审 | — |
+| 其他 H5 平台（itch.io / 4399 / QQ 小游戏） | ➖ 不可用 | — | — | 本机无账号/CLI，未硬闯；微信小游戏按用户要求排除 | — |
+
+详细适配说明、验证与剩余风险见 `docs/PUBLISHING.md`。
