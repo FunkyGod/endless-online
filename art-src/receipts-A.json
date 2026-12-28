@@ -1,0 +1,42 @@
+[
+  {
+    "id": "img-01",
+    "url": "cindy-media://blobs/95c45f5af830a0dde8a89a740894306a79f2b00fdb38180208c8660183beb6b5.png",
+    "invocation_id": "80a89934-cb3f-459c-a1a8-cfcd4424fe7a"
+  },
+  {
+    "id": "img-02",
+    "url": "cindy-media://blobs/11483781a47bc690c9ed8af3929cf04515a2bd804ef259849297f415e573a130.png",
+    "invocation_id": "39539a59-d0bf-4d17-85f4-56a0ea13b0c6"
+  },
+  {
+    "id": "img-03",
+    "url": "cindy-media://blobs/f7cff1d1ed650787d5207d836bde29da704c8fdc05b4f1697b0ff398df311a7d.png",
+    "invocation_id": "62c1eeac-8fce-4ce4-a4bd-b3658a5e8371"
+  },
+  {
+    "id": "img-04",
+    "url": "cindy-media://blobs/2a56bf04423313a4806c32861807dfc1faa6f895ec14636715ffb0b3c924fb6c.png",
+    "invocation_id": "a2571383-bc30-4e7e-b977-127e7310a496"
+  },
+  {
+    "id": "img-05",
+    "url": "cindy-media://blobs/b1375286e48b1635232c43dffb1491540120beb599495ce60ce9611ccc2287a8.png",
+    "invocation_id": "377c8bf3-a865-4695-a360-0931baf1bf69"
+  },
+  {
+    "id": "img-06",
+    "url": "cindy-media://blobs/ee7cf276685dcbe4566b19e6c59584fc3c4cd675b0c3f3a5481f3d4e83f6f431.png",
+    "invocation_id": "f9b17766-9048-4c7e-a2da-fe145382f250"
+  },
+  {
+    "id": "img-07",
+    "url": "cindy-media://blobs/424933da9aef059611879de111c8952730904a76a534a0a2d412d4b4d165ec95.png",
+    "invocation_id": "4edb6385-66eb-406e-814d-59a027972109"
+  },
+  {
+    "id": "img-08",
+    "url": "cindy-media://blobs/6a6ed9524c122c8d9b69abcb32ea6143e635b6a6ee934bef2346836a13cfc459.png",
+    "invocation_id": "c2ee6ea7-cbea-4e89-9e0b-fe0be90b1f65"
+  }
+]

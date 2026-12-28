@@ -1,0 +1,210 @@
+{
+  "img-01": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-1.jpg",
+    "attempts": 2,
+    "conclusion": "登录按钮文字已通过AI编辑清除；雪花、弧面玻璃、纵深机柜材质清晰。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-02": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-1.jpg",
+    "attempts": 1,
+    "conclusion": "高位CCTV；左公告板、单根顶灯、尽头铁门与右密码锁均核对，门牌3__可辨。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-03": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-1.jpg",
+    "attempts": 1,
+    "conclusion": "立体锈蚀门、右密码锁、3与两横线可辨；右门缝绿光，无多余字。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-04": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-1.jpg",
+    "attempts": 1,
+    "conclusion": "逐一点数：恰好4床、5双共10只系带鞋；最右第五双焦黑有灰烬。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-05": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-2.jpg",
+    "attempts": 1,
+    "conclusion": "摄影纸纤维、折痕撕边、下边缘鞋印；14/25/72/48范围留白无字。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-06": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-2.jpg",
+    "attempts": 1,
+    "conclusion": "损坏壳体、老键盘、线缆明确；玻璃反射无脸人影，空白绿框位置已校准。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-07": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-2.jpg",
+    "attempts": 1,
+    "conclusion": "精细真实烧焦扫描图；左上出口、中间第三机柜、右电源室明确，中文标签精绘定位。",
+    "refinements": "PIL precise Chinese labels"
+  },
+  "img-08": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-2.jpg",
+    "attempts": 1,
+    "conclusion": "AI弧面玻璃裁切压暗，保留边缘灰尘划痕，无固定光标；终章需UI叠动态光标。",
+    "refinements": "AI glass crop and black-level refinement"
+  },
+  "img-09": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-3.jpg",
+    "attempts": 1,
+    "conclusion": "受潮纸张、反复划线、碎玻璃和手电光斑清楚；无可读正文。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-10": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-3.jpg",
+    "attempts": 1,
+    "conclusion": "真实连续打印纸、三处红圈空方括号、咖啡水渍清楚；数字由UI叠加。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-11": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-3.jpg",
+    "attempts": 1,
+    "conclusion": "恰好一双两只系带鞋；焦灰、裂皮、灰烬和床底细节清楚。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-12": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-3.jpg",
+    "attempts": 2,
+    "conclusion": "首版机位偏差已弃用；改以02原图AI编辑，同机位同门锁公告板，灯暗纸条焦痕可辨。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-13": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-4.jpg",
+    "attempts": 1,
+    "conclusion": "左旧右新双栏、三个比对箭头、圈划与厚纸扫描材质明确。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-14": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-4.jpg",
+    "attempts": 1,
+    "conclusion": "三机柜中第三柜冒烟暗红火；左出口单红灯；右铁门明锁与K背影按锁的手均核对。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-15": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-4.jpg",
+    "attempts": 1,
+    "conclusion": "值班表焦角、空白工牌、对讲机、冷咖啡、手电、摊开夹与CRT斜绿光齐全。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-16": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-4.jpg",
+    "attempts": 1,
+    "conclusion": "屏幕外与屏幕内恰好两同姿背影；双手在桌面，无正脸无额外肢体。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-17": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-5.jpg",
+    "attempts": 2,
+    "conclusion": "黑机柜、中央CRT、右墙物理闸、线缆冷雾齐全；英文铭牌已AI编辑清除。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-18": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-5.jpg",
+    "attempts": 2,
+    "conclusion": "恰好两同衣背影，左出门右终端替身；门牌文字已AI编辑清除。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-19": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-5.jpg",
+    "attempts": 1,
+    "conclusion": "四屏重复同一空椅，前景空椅呼应；无人、静止幽闭。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-20": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-5.jpg",
+    "attempts": 1,
+    "conclusion": "机柜指示和屏幕全部熄灭；出口晨光与浮尘明确，释然告别。",
+    "refinements": "JPEG palette matching"
+  },
+  "img-21": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-6.jpg",
+    "attempts": 1,
+    "conclusion": "前景玩家与中景三队友共恰好四人；左Ash背包、中Mika耳机、右0x04噪点，均不露脸。",
+    "refinements": "JPEG palette matching"
+  },
+  "char-ash": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-6.jpg",
+    "attempts": 1,
+    "conclusion": "灰蓝旧外套、背包、挂绳、短发挺直侧背影，脸部完全隐入阴影。",
+    "refinements": "JPEG palette matching"
+  },
+  "char-mika": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-6.jpg",
+    "attempts": 1,
+    "conclusion": "暗粉暖灰、耳机旧便携终端、散发、裂图侵蚀；双手自然，无清晰正脸。",
+    "refinements": "JPEG palette matching"
+  },
+  "char-0x04": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-6.jpg",
+    "attempts": 1,
+    "conclusion": "黑色兜帽同源姿势、虚线追踪空框、绿噪点扫描线；五官空白、手持终端。",
+    "refinements": "JPEG palette matching"
+  },
+  "char-you": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-7.jpg",
+    "attempts": 1,
+    "conclusion": "同源黑兜帽、绿终端照手与眼镜边缘，脸不可辨，手部自然。",
+    "refinements": "JPEG palette matching"
+  },
+  "char-k": {
+    "status": "PASS",
+    "viewed": true,
+    "reviewPage": "review-7.jpg",
+    "attempts": 1,
+    "conclusion": "疲惫运维背影、工牌、手停电闸，焦表与烟雾红光；无正脸与异常肢体。",
+    "refinements": "JPEG palette matching"
+  }
+}

@@ -1,0 +1,30 @@
+[
+  {
+    "id": "img-17",
+    "url": "cindy-media://blobs/20c5f657b8d8a23f2b42ba8ede872ed3cae9237fa4035f58dd11828bbe0459b7.png",
+    "invocation_id": "20baff5b-41bf-4336-b2df-db2185b2abf1",
+    "prompt": "Erase ALL lettering from white warning plate above RIGHT wall power lever, leaving blank scuffed metal. Keep lever, CRT, rack array, camera and photograph otherwise IDENTICAL.",
+    "attempts": 2
+  },
+  {
+    "id": "img-18",
+    "url": "cindy-media://blobs/7ed9cb7f2d7ba406da3d48d152af711dc7448cc687c35986e71f1a9a776faba4.png",
+    "invocation_id": "f9d4f4a8-4ff8-483d-927c-7b1fbdeb3f0d",
+    "prompt": "Remove readable Room-009 lettering from door plate, leave blank corroded plate. Keep EXACTLY TWO matching jacketed people, one exiting left doorway, one seated deep right at green CRT. Preserve anatomy, pose, camera and lighting IDENTICAL. No text.",
+    "attempts": 2
+  },
+  {
+    "id": "img-01",
+    "url": "cindy-media://blobs/708fbe3a9bb2ed0e97062f03892597e792c0e4bdeed95b73e64cadb4400b0a0d.png",
+    "invocation_id": "2c143a80-9117-43c3-8f4f-a1b7696db491",
+    "attempts": 2,
+    "prompt": "Remove tiny LOGIN lettering only, preserve exact photograph."
+  },
+  {
+    "id": "img-12",
+    "url": "cindy-media://blobs/b4930bf85ba6989c0a9ccfb40bedb64a03135e604458082a371ad81a3f3c85c6.png",
+    "invocation_id": "12988b16-6517-4578-bb4a-6bf977398364",
+    "attempts": 2,
+    "prompt": "Edit img-02 preserving exact camera and architecture; dim lamp, add floor paper and soot."
+  }
+]

@@ -1,0 +1,22 @@
+# 依赖与本地构建产物
+node_modules/
+tests/node_modules/
+dist/
+publish/
+release/*.zip
+release/**/*.zip
+*.log
+*.tmp
+
+# 本地环境与系统文件
+.env
+.env.*
+.DS_Store
+Thumbs.db
+nul
+.tmp/
+.tmp_*/
+art-src/raw/
+art-src/raw-v2/
+tests/results/*.json
+tests/results/*.log

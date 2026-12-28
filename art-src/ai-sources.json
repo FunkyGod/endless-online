@@ -1,0 +1,34 @@
+[
+  {
+    "id": "01",
+    "prompt": "A close straight-on view of the convex dark glass of an old CRT computer monitor in an abandoned 2019 server room. The curved glass fills nearly all the composition with just thin worn graphite plastic edges, a faint frosty white horizontal glow in the center and analog television snow, magnetic distortion, ghosts of rectangular login panels but absolutely NO readable text or symbols. Edge reflections subtly suggest dark server racks. Extremely dark charcoal #0B0D10 #14181E and desaturated cold grey, old CCTV screenshot texture, fine grain and sparse horizontal scanlines, restrained photographic material quality, atmospheric technological isolation. NO letters, numbers, logos, purple, saturated colors, gore, faces.",
+    "source": "Cindy Art / openai/gpt-image-2 / openai / quality high",
+    "managedMedia": "cindy-media://blobs/c549282f03a281d39c82baa7c0c166957f2a7a9aa00b71f41fe5ab98cf5b8d4b.png",
+    "generationSizeIntent": "1008x1120",
+    "note": "最终实际输出尺寸以原始 PNG 为准，交付缩放保持接近原始比例；01 使用允许的 4:3。"
+  },
+  {
+    "id": "02",
+    "prompt": "Vertical 9:16 cinematic abandoned basement corridor seen from a high ceiling CCTV camera. A straight concrete hallway, distressed ash grey walls, peeling paint, no people. Back iron door centered around x=53%, y=44%, door spans x=39% to 66%, y=30% to 66%; small keypad on door right. Large old framed noticeboard with blank torn sheets prominently on LEFT wall around x=8%-29%, y=36%-58%. One fluorescent ceiling tube clearly visible in TOP quarter, centered, x=25%-74%, y=7%-12%. Damp worn tile floor, cable conduits, heavy shadow in corners. High quality photographic architectural still, 2019 low frame rate surveillance capture, extremely dark charcoal and desaturated cold greys #0B0D10 #14181E #232A34 #6B7785, soft cold white light, subtle analog scanlines, restrained fine grain, light compression damage, believable concrete microtexture. Atmospheric horror through absence. NO text, NO numbers, NO letters, NO logos, NO neon purple, NO saturated colors, NO gore, NO faces. Preserve readable structural silhouettes on mobile.",
+    "source": "Cindy Art / openai/gpt-image-2 / openai / quality high",
+    "managedMedia": "cindy-media://blobs/f19530475259949186a27bfb88439844642fd2d428b6dad41495831f6b7d0dd1.png",
+    "generationSizeIntent": "864x1536",
+    "note": "最终实际输出尺寸以原始 PNG 为准，交付缩放保持接近原始比例；01 使用允许的 4:3。"
+  },
+  {
+    "id": "04",
+    "prompt": "PORTRAIT VERTICAL PHOTOGRAPH, aspect ratio 9:10, frame is TALLER than wide, 1008 by 1120. A high-angle CCTV still of an abandoned cramped concrete staff sleeping room, EXACTLY FOUR military folding cots stand side by side, full length visible. Beds extend from back wall at 25% image height to their feet at 70% image height. At the bottom from y=76% to 92%, show EXACTLY FIVE PAIRS OF SHOES, ten individual lace-up shoes, in one straight row facing the camera across the entire width, no overlap, no extra shoes. Pair centers x=12%,31%,50%,69%,88%. First four pairs dusty cold grey, fifth rightmost pair soot-blackened with a little ash. Shoes natural proportions. Four beds, five pairs, unsettling mismatch. A little ceiling with exposed pipes in upper 20%, old fluorescent tube at upper left. Photorealism, dark atmospheric low fidelity CCTV, peeling grey concrete and worn blankets, low saturation charcoal #0B0D10 #14181E #232A34 and muted cold white #D6DCE5, very subtle thin scanlines, light grain. NO TEXT, no letters, no logos, no people, no gore, no purple. Strong believable architecture and materials. CRITICAL output VERTICAL PORTRAIT 9:10, not landscape.",
+    "source": "Cindy Art / openai/gpt-image-2 / openai / quality high",
+    "managedMedia": "cindy-media://blobs/79f9b9a0654f0f39ee344be23c90b15d4253357cec9efd4138dc749de120b2ac.png",
+    "generationSizeIntent": "1008x1120",
+    "note": "最终实际输出尺寸以原始 PNG 为准，交付缩放保持接近原始比例；01 使用允许的 4:3。"
+  },
+  {
+    "id": "06",
+    "prompt": "Close-up abandoned vintage CRT computer terminal on a dirty metal desk in a burnt out 2019 basement server room, portrait 9:10 composition. Entire monitor occupies x=13%-87%, y=12%-73%, chunky cracked graphite plastic casing, convex green phosphor screen within x=21%-78%, y=22%-58%. Screen has a soft ghostly reflection of a single indistinct human shoulder and head silhouette, barely visible in glass, no facial features, not a monster. Screen mostly dark bottle green with thin muted phosphor scanline texture, and one clearly defined BLANK rectangular green action panel at x=35%-66%, y=48%-57%, absolutely NO text or glyphs. Dusty chunky keyboard occupies bottom quarter, loose cables, worn chipped corners, tiny status lamp. High quality photographic technological horror still, muted charcoal #0B0D10 #14181E #232A34, restrained mint #3EE0A8 phosphor highlights, low saturation, fine analog noise. NO letters, numbers, readable text, logos, purple, neon, gore, faces.",
+    "source": "Cindy Art / openai/gpt-image-2 / openai / quality high",
+    "managedMedia": "cindy-media://blobs/d2e3cab6facd1072dbcd0256e8ac8ef0d01b475eb90a285e295c6f94273841e7.png",
+    "generationSizeIntent": "1008x1120",
+    "note": "最终实际输出尺寸以原始 PNG 为准，交付缩放保持接近原始比例；01 使用允许的 4:3。"
+  }
+]

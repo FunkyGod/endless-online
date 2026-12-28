@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0B0D10">
+  <meta name="description" content="《ENDLESS // 永不下线》——移动端竖屏、纯图文、可离线游玩的伪界面恐怖解谜。">
+  <title>ENDLESS // 永不下线</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <div id="app" data-testid="app">
+    <div class="phone-frame" id="phone-frame">
+
+      <!-- 顶部状态栏 -->
+      <header class="status-bar" id="status-bar" data-testid="status-bar">
+        <div class="status-row">
+          <span class="status-server" data-testid="status-server"><i class="dot" id="server-dot" aria-hidden="true">●</i> <span>SERVER-00</span></span>
+          <span class="status-online" data-testid="status-online">ONLINE: 0004</span>
+          <span class="status-ping" data-testid="status-ping">PING: 18ms</span>
+        </div>
+        <div class="status-row status-row-2">
+          <span class="status-timer" data-testid="status-timer">--:--:--</span>
+          <span class="status-tools">
+            <button type="button" class="icon-btn" id="sound-toggle" data-testid="sound-toggle" aria-label="音效开关">[ 音效：开 ]</button>
+            <button type="button" class="icon-btn close-btn" id="force-close" data-testid="force-close" hidden>[× 关闭]</button>
+          </span>
+        </div>
+      </header>
+
+      <!-- 主内容区 -->
+      <main class="main" id="main">
+
+        <!-- 标题页 -->
+        <section class="screen start-screen" id="start-screen" data-testid="start-screen" aria-label="标题页"></section>
+
+        <!-- 终端 -->
+        <section class="panel panel-terminal" id="panel-terminal" hidden aria-label="终端">
+          <div class="broadcast" id="broadcast" hidden></div>
+          <div class="terminal-media" id="terminal-media"></div>
+          <div class="terminal-scroll" id="terminal-scroll">
+            <div class="terminal-screen" id="terminal-screen" data-testid="terminal-screen" aria-live="polite"></div>
+          </div>
+          <div class="action-bar" id="action-bar"></div>
+          <div class="chip-bar" id="chip-bar" aria-label="快捷指令"></div>
+          <form class="input-row" id="terminal-form" autocomplete="off">
+            <span class="input-prompt" aria-hidden="true">&gt;</span>
+            <input id="terminal-input" data-testid="terminal-input" class="cmd-input" type="text" maxlength="120"
+              placeholder="输入指令…" aria-label="终端指令输入" autocomplete="off" autocapitalize="off" spellcheck="false" enterkeyhint="send">
+            <button type="button" class="send-btn" id="terminal-send" data-testid="terminal-send">发送</button>
+          </form>
+        </section>
+
+        <!-- 频道 -->
+        <section class="panel panel-comms" id="panel-comms" hidden aria-label="频道">
+          <div class="channel-tabs" role="tablist" aria-label="频道切换">
+            <button type="button" role="tab" class="ch-tab is-active" data-testid="channel-tab-squad" data-channel="squad" aria-selected="true"># 小队频道</button>
+            <button type="button" role="tab" class="ch-tab" data-testid="channel-tab-mika" data-channel="mika" aria-selected="false">@ Mika <span class="ch-badge" id="unread-mika" hidden>0</span></button>
+            <button type="button" role="tab" class="ch-tab" data-testid="channel-tab-0x04" data-channel="0x04" aria-selected="false">@ 0x04 <span class="ch-badge" id="unread-0x04" hidden>0</span></button>
+          </div>
+          <div class="chat-list" id="chat-list" data-testid="chat-list" aria-live="polite"></div>
+          <div class="farewell-bar" id="farewell-bar" hidden></div>
+          <form class="input-row chat-input-row" id="chat-form" autocomplete="off">
+            <input id="chat-input" data-testid="chat-input" class="chat-input" type="text" maxlength="80"
+              placeholder="发送消息…" aria-label="频道消息输入" autocomplete="off" enterkeyhint="send">
+            <button type="button" class="send-btn" id="chat-send" data-testid="chat-send">发送</button>
+          </form>
+        </section>
+
+        <!-- 缓存 -->
+        <section class="panel panel-cache" id="panel-cache" hidden aria-label="缓存">
+          <div class="cache-view" id="cache-view" data-testid="cache-view"></div>
+        </section>
+      </main>
+
+      <!-- 底部 Tab 栏 -->
+      <nav class="tabbar" id="tabbar" role="tablist" aria-label="主功能切换">
+        <button type="button" role="tab" class="tab-btn is-active" id="tab-terminal" data-testid="tab-terminal" data-tab="terminal" aria-selected="true"><span class="tab-prefix">[</span><span class="tab-glyph">&gt;_</span> 终端<span class="tab-prefix">]</span></button>
+        <button type="button" role="tab" class="tab-btn" id="tab-comms" data-testid="tab-comms" data-tab="comms" aria-selected="false"><span class="tab-prefix">[</span><span class="tab-glyph">●</span> 频道 <span class="badge" id="comms-badge" data-testid="comms-badge" hidden>0</span><span class="tab-prefix">]</span></button>
+        <button type="button" role="tab" class="tab-btn" id="tab-cache" data-testid="tab-cache" data-tab="cache" aria-selected="false"><span class="tab-prefix">[</span><span class="tab-glyph">▤</span> 缓存<span class="tab-prefix">]</span></button>
+      </nav>
+
+      <!-- 密码盘弹窗 -->
+      <div class="overlay modal" id="keypad" data-testid="keypad" hidden>
+        <div class="modal-card keypad-card" role="dialog" aria-modal="true" aria-label="铁门密码盘">
+          <div class="modal-head">
+            <span class="modal-title">铁门 · 3__</span>
+            <button type="button" class="icon-x" data-testid="keypad-close" aria-label="关闭密码盘">✕</button>
+          </div>
+          <div class="keypad-display" data-testid="keypad-display">—</div>
+          <div class="keypad-error" id="keypad-error" role="alert"></div>
+          <div class="keypad-grid">
+            <button type="button" class="key-btn" data-testid="keypad-key-1">1</button>
+            <button type="button" class="key-btn" data-testid="keypad-key-2">2</button>
+            <button type="button" class="key-btn" data-testid="keypad-key-3">3</button>
+            <button type="button" class="key-btn" data-testid="keypad-key-4">4</button>
+            <button type="button" class="key-btn" data-testid="keypad-key-5">5</button>
+            <button type="button" class="key-btn" data-testid="keypad-key-6">6</button>
+            <button type="button" class="key-btn" data-testid="keypad-key-7">7</button>
+            <button type="button" class="key-btn" data-testid="keypad-key-8">8</button>
+            <button type="button" class="key-btn" data-testid="keypad-key-9">9</button>
+            <button type="button" class="key-btn key-fn" data-testid="keypad-clear">清空</button>
+            <button type="button" class="key-btn" data-testid="keypad-key-0">0</button>
+            <button type="button" class="key-btn key-ok" data-testid="keypad-ok">确认</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 游戏内模拟弹窗（伪系统弹窗，带水印） -->
+      <div class="overlay modal popup-layer" id="fake-popup" data-testid="fake-popup" hidden>
+        <div class="popup-card" role="dialog" aria-modal="true" aria-label="游戏内模拟界面">
+          <div class="popup-frame-label">ENDLESS 客户端 · 游戏内模拟界面</div>
+          <div class="popup-title">[ENDLESS 客户端请求]</div>
+          <div class="popup-body">程序正在尝试读取你的&quot;本地操作记忆&quot;</div>
+          <div class="popup-note">（游戏内模拟界面，不会访问真实系统权限）</div>
+          <div class="popup-actions">
+            <button type="button" class="btn" data-testid="popup-deny">[拒绝]</button>
+            <button type="button" class="btn primary" data-testid="popup-allow">[允许]</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 文档阅读器 -->
+      <div class="overlay doc-viewer" id="doc-viewer" data-testid="doc-viewer" hidden>
+        <div class="doc-sheet" role="dialog" aria-modal="true" aria-label="缓存文档">
+          <div class="doc-head">
+            <span class="doc-head-cat" id="doc-head-cat">CACHE</span>
+            <button type="button" class="doc-close-btn" data-testid="doc-close">✕ 关闭</button>
+          </div>
+          <div class="doc-body" id="doc-body"></div>
+        </div>
+      </div>
+
+      <!-- 放大查看 -->
+      <div class="overlay zoom-overlay" id="zoom-overlay" hidden>
+        <img class="zoom-img" id="zoom-img" alt="放大查看">
+        <button type="button" class="zoom-close-btn" id="zoom-close-btn" aria-label="退出放大">✕ 退出放大</button>
+      </div>
+
+      <!-- 原画设定集（图鉴） -->
+      <div class="overlay gallery-overlay" id="gallery-overlay" data-testid="gallery-overlay" hidden>
+        <div class="gallery-sheet" role="dialog" aria-modal="true" aria-label="原画设定集">
+          <div class="gallery-head">
+            <div class="gallery-head-text">
+              <div class="gallery-head-title">原画设定集</div>
+              <div class="gallery-sub" data-testid="gallery-sub">26 张原画 · 场景 / 结局 / 角色</div>
+              <div class="gallery-hint" data-testid="gallery-hint">含剧透 · 通关后再看体验更佳</div>
+            </div>
+            <button type="button" class="gallery-close-btn" data-testid="gallery-close" aria-label="关闭图鉴">[ 关闭 ]</button>
+          </div>
+          <div class="gallery-list" id="gallery-list" data-testid="gallery-list"></div>
+        </div>
+      </div>
+      <div class="overlay gallery-preview-layer" id="gallery-preview" data-testid="gallery-preview" hidden>
+        <div class="gallery-preview-card" role="dialog" aria-modal="true" aria-label="原画预览">
+          <button type="button" class="gallery-preview-close-btn" data-testid="gallery-preview-close" aria-label="关闭预览">[ 关闭预览 ]</button>
+          <img class="gallery-preview-img" id="gallery-preview-img" data-testid="gallery-preview-img" alt="">
+          <div class="gallery-preview-meta">
+            <div class="gallery-preview-title" id="gallery-preview-title" data-testid="gallery-preview-title"></div>
+            <div class="gallery-preview-caption" id="gallery-preview-caption" data-testid="gallery-preview-caption"></div>
+            <div class="gallery-preview-hint">点击空白处或按 Esc 返回图鉴</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 结局全屏 -->
+      <div class="ending-screen" id="ending-screen" data-testid="ending-screen" hidden></div>
+
+      <!-- 暗闪层 -->
+      <div class="screen-flash" id="screen-flash" aria-hidden="true"></div>
+
+      <!-- Toast -->
+      <div class="toast" id="toast" data-testid="toast" hidden role="status"></div>
+
+      <!-- 扫描线（纯 CSS 覆盖） -->
+      <div class="scanlines" aria-hidden="true"></div>
+    </div>
+  </div>
+
+  <script src="src/art-data.js"></script>
+  <script src="src/content.js"></script>
+  <script src="src/core.js"></script>
+  <script src="src/ui.js"></script>
+  <script src="src/overlays.js"></script>
+  <script src="src/flow.js"></script>
+  <script src="src/app.js"></script>
+</body>
+</html>
