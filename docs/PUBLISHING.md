@@ -92,3 +92,8 @@
 - **预检与提审**：`precheck-review` → `preaudit_status=passed`、`blockers=[]`（仅 1 条 warning `QUALIFICATION_FACTS_UNCONFIRMED`）；`submit-review --yes` 仍被平台 422「发布额度不足：滚动 168 小时最多首次发布 10 款」拒绝，`log_id=d403800e-d8bf-45a2-ad94-5f72fc7f0d8d`，草稿版本 `V-20261228` 保留（`review_status=draft`、`app_publish_status=unpublished`）。**尚未送审/未上线，线上无广告收益**；后续额度窗口恢复后重跑 `precheck-review` + `submit-review --yes` 即可。
 - **本地验证**：`node tools/verify-adapters.mjs` → 6/6 PASS（三套适配包 390×844/320×568）；`node tools/verify-tap-reward.mjs` → 4/4 PASS（无 SDK 降级不发奖且可进主线；提前关闭不发奖；完整观看发奖并写入今日记录、再次查看不重拉广告、320 宽无溢出；错误码字符串 `2004` 友好降级不发奖）；`node tests/audit.mjs` → `issues: []`。
 - **回执文件**：`publish/taptap-platform/receipts/upload-h5-ads*.json`、`select-package-ads*.json`、`module-package-ads-before/after.json`、`save-ads*.json`、`integrate-ads-check.json`、`precheck-ads.json`、`submit-ads.json`、`analyze-status-ads.json`。
+
+
+### 2026-12-30 07:35（北京时间）回查
+
+- 《ENDLESS // 永不下线》TapTap 开发者平台 app 1225126 草稿 V-20261228（广告开关 true、代码入包、预检 passed）07:35 再次 submit-review 仍被额度 422 拒（log_id 8adb071c-bf3a-48e8-aa8a-38d9153805dd）；其它平台无变化。
