@@ -1,0 +1,108 @@
+/* TapTap 开发者平台 H5 专属：可选激励视频提示入口（仅打进该平台包） */
+.tap-reward-title-note {
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--muted);
+  text-align: center;
+  letter-spacing: 0.01em;
+  padding: 0 4px;
+}
+.tap-reward-title-btn {
+  border-style: dashed;
+}
+.tap-hint-btn.is-claimed {
+  color: var(--green);
+  border-color: rgba(62, 224, 168, 0.55);
+}
+.tap-hint-btn[hidden] { display: none; }
+.tap-reward-overlay {
+  z-index: 82;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+.tap-reward-overlay[hidden] { display: none; }
+.tap-reward-card {
+  width: min(360px, 100%);
+  max-height: calc(100% - 24px);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  background: #11151b;
+  border: 1px solid rgba(62, 224, 168, 0.35);
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.7), 0 0 0 1px rgba(62, 224, 168, 0.05) inset;
+}
+.tap-reward-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding-bottom: 10px;
+  border-bottom: 1px dashed var(--line);
+  margin-bottom: 12px;
+}
+.tap-reward-title {
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: var(--green);
+}
+.tap-reward-close {
+  min-height: 40px;
+  padding: 0 10px;
+  background: transparent;
+  border: 1px solid var(--line);
+  border-radius: 7px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 11px;
+  white-space: nowrap;
+}
+.tap-reward-body {
+  font-family: var(--mono);
+  font-size: 12.5px;
+  line-height: 1.75;
+  color: var(--text);
+}
+.tap-reward-text {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.tap-reward-hint-label {
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  color: var(--amber);
+  margin-bottom: 6px;
+}
+.tap-reward-hint {
+  padding: 10px;
+  border: 1px solid rgba(62, 224, 168, 0.3);
+  border-radius: 8px;
+  background: rgba(62, 224, 168, 0.06);
+  color: #dcf9ef;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.tap-reward-note {
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin-top: 12px;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+}
+.tap-reward-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 12px;
+}
+.tap-reward-actions .btn {
+  width: 100%;
+  min-height: 46px;
+  font-size: 13px;
+}
+.tap-reward-actions:empty { display: none; }

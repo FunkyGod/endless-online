@@ -124,7 +124,16 @@ const PLAIN_CSS = fs.readFileSync(path.join(SRC, 'styles.css'), 'utf8');
   rmrf(dir);
   copyCommon(dir);
   write(path.join(dir, 'src', 'styles.css'), PLAIN_CSS);
-  write(path.join(dir, 'index.html'), baseHtml());
+  // TapTap 开发者平台 H5 专属：官方生成的激励视频管理模板 + 玩家主动点击的可选提示入口
+  const tapSrc = path.join(ROOT, 'tools', 'taptap-platform-src');
+  copyFile(path.join(tapSrc, 'AdManager.js'), path.join(dir, 'src', 'AdManager.js'));
+  copyFile(path.join(tapSrc, 'tap-reward.js'), path.join(dir, 'src', 'tap-reward.js'));
+  copyFile(path.join(tapSrc, 'tap-reward.css'), path.join(dir, 'src', 'tap-reward.css'));
+  write(path.join(dir, 'index.html'), baseHtml(
+    '',
+    ['./src/AdManager.js', './src/tap-reward.js'],
+    '<link rel="stylesheet" href="src/tap-reward.css">'
+  ));
   const zip = zipDir(path.join(PUB, 'taptap-platform', 'endless-online'), 'endless-online/');
   const out = path.join(PUB, 'taptap-platform', 'endless-h5.zip');
   write(out, zip);

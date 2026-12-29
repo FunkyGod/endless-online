@@ -11,13 +11,14 @@
 - **内容结构**：终端 / 频道 / 缓存 三 Tab 伪界面；谜题包括错误日志提取密码 `319`、连续 3 次向后退打破循环、伪系统弹窗（明确标注「游戏内模拟界面」水印）、擦除烧焦平面图解锁物理断电口令、终端指令 `/sync`、`/inspect Ash|Mika|0x04`、`/logout --swap 0x04`、`/save`、`/kill -9 --all`。
 - **美术**：26 张原创原画（21 张场景/线索/结局 + 5 张角色概念原画，Cindy Art / openai/gpt-image-2 quality=high）+ 5 头像 + 应用图标；游戏内含「原画设定集」图鉴、5 份成员档案文档。
 - **技术**：纯 HTML/CSS/JS，**零运行时依赖、零外部网络请求、无账号/支付/广告 SDK、无外链字体/图片/音频**；音效为 WebAudio 合成（带开关），震动使用 `navigator.vibrate`（可降级），存档使用 `localStorage`；单文件离线版可 `file://` 直接打开。
+  - 例外（2026-12-29）：仅 TapTap 开发者平台 H5 包 `publish/taptap-platform/endless-h5.zip` 接入了玩家主动点击的可选 TapTap 激励视频入口（H5 端仅 TapTap 运行时提供 `tap.createRewardedVideoAd`，无 SDK 时自动降级）；主版本 `dist/endless-online.html`、`src/` 与其它平台包不含广告代码。
 - **体积**：`dist/endless-online.html` 6.44 MB（26 张原画 + 头像全部 base64 内联）；`assets/art/` 运行图总量 4,010,379 字节。提供 `?fast=1` 快速模式与 `?fresh=1`。
 - **适配验证**：Playwright 实测 390×844、320×568 无横向溢出；E2E 30/30 通过、审计 179/179 钩子（详见 `docs/TEST_REPORT.md`）。真机软键盘/真实 iOS Safari 尚未实测（发布前建议用平台预览或手机浏览器走一遍主线）。
 - **作者/主体名**：待与用户确认（若平台需要开发者主体名，优先沿用用户账号已有主体：TapTap「猫咪不吃愚的taptap工作室」、B站「猫咪不吃愚」、redapp「thirdAgent」等，具体以本机已登录账号为准；不确定时按阻塞点通知用户）。
 - **合规说明**：
   - 全部伪系统弹窗均带游戏内边框/水印「ENDLESS 客户端 · 游戏内模拟界面」，不调用真实系统权限、不伪造真实运营商/支付/防沉迷提示。
   - 恐怖题材克制：无血腥直白描写、无自残/自杀诱导、无现实机房/机构影射、无脏话、无鬼脸；恐惧来自时间错位、撤回记录、替身与身份替换。
-  - 完全免费、无广告、无内购；单机离线，不收集/不上传任何个人数据；首次启动不联网。
+  - 完全免费、无内购；主线单机离线、不收集/不上传任何个人数据、首次启动不联网。主版本与其它平台包无广告；仅 TapTap 开发者平台 H5 包含玩家主动点击的可选激励视频（观看完整才解锁当日额外线索，不看/失败/取消均可正常通关，不自动弹广告、不阻断主线）。
   - 建议适龄提示：16+（恐怖/悬疑氛围、轻微惊悚文字与画面）。
 - **用户授权（重要）**：用户于 2026-12-28 在本任务再次明确：「告知 伙伴 游戏发布助理 发布游戏」「我授权 游戏发布助理 全权发布」。结合用户长期授权（user_publish_assistant_authority）：发布助理**全权处理游戏发布**，无需逐项再请用户确认；要在**各个常用、用户可见的平台**确保发布成功；遇到平台细节不合适可在本项目内单独适配改造（建议放 `dist/<平台名>/`）后继续发布，不要因适配麻烦轻易跳过；发布助理拥有本机电脑操作权限，可直接用文件、命令行、浏览器/后台操作；遇到阻塞点（扫码登录、实名认证、资质/隐私声明、平台人工审核等需要用户本人操作）时，**及时通知用户**（通过 `send_to_session` 回传本任务并写明需要用户做什么），同时继续推进其他平台。**不含微信小游戏（用户此前明确排除，无需适配发布）**。
 
@@ -75,10 +76,19 @@
 | GitHub 开源 | ✅ 已开源（MIT） | FunkyGod | https://github.com/FunkyGod/endless-online | 源码/素材/测试/发布工具/文档已脱敏并推送；AI 美术来源已注明 | 2026-12-28 |
 | Cloudflare Pages | ✅ 已上线 | Cloudflare `10be1d93655424fcd323ee3b7b65da2c` | https://endless.funkygod.vip ｜ https://endless-online.pages.dev | GitHub `main` 自动构建部署 success；HTTP 200、标题正确、无外链 | 2026-12-28 |
 | TapTap Play | ✅ 已上线 | 古妞妞（993） | https://play.taptap.com/p/hex6bj-endless-online （game `u-hmnz3x6nev`，code `hex6bj`，快照 `0641e410c00d9510e2c1`） | `check` 3 条非阻断提示；`publish_game(public:true)` 成功 `status=live`；公开页 HTTP 200 | 2026-12-28 14:18 |
-| TapTap 开发者平台 | ⛔ 提审被首发额度阻塞（未送审/未上线） | 猫咪不吃愚的taptap工作室（588792） | app `1225126`，资料版本 `V-20261228`（draft），资料页 https://developer.taptap.cn/v3/588792/app/1225126/store/update | H5 包 `publish/taptap-platform/endless-h5.zip`（1,369,432 B；h5VersionId `1025916`、h5PackageId `402306`、artifactId `456354`）；图标/横版/方图/6 截图/27.5s 实机录屏（videoId `6377969`）已保存；隐私（audit 50991）、AI 声明（546320）、适龄 16+（546320）均已 approved；precheck passed（blockers=[]）；submit-review 返回 422 首发额度不足（滚动 168 小时最多首次发布 10 款），待额度窗口恢复后重试 | 2026-12-28 14:50 |
+| TapTap 开发者平台 | ⛔ 提审被首发额度阻塞（未送审/未上线） | 猫咪不吃愚的taptap工作室（588792） | app `1225126`，资料版本 `V-20261228`（draft），资料页 https://developer.taptap.cn/v3/588792/app/1225126/store/update | H5 包 `publish/taptap-platform/endless-h5.zip`（2026-12-29 更新为 1,376,305 B，sha256 `5758f2ca…becd62`；h5VersionId `1055619`、h5PackageId `418633`、artifactId `474001`，main 槽位已绑定）；图标/横版/方图/6 截图/27.5s 实机录屏（videoId `6377969`）已保存；隐私（audit 50991）、AI 声明（546320）、适龄 16+（546320）均已 approved；TapTap H5 可选激励视频已接入，`miniapp_ad_enabled` 已由 `false` 保存为 `true` 并回读；precheck passed（blockers=[]）；2026-12-29 submit-review 仍被 422 首发额度不足拒绝（log_id `d403800e-d8bf-45a2-ad94-5f72fc7f0d8d`），待额度窗口恢复后重试 | 2026-12-28 14:50；2026-12-29 更新 |
 | 小红书小工具 | 🕒 已送审·审核中 | redapp `thirdAgent` | appId `6b31ff80261c1b00159edc31` v1.0.0；ZIP `publish/endless-online-xhs-1.0.0.zip`（1,369,329 B，md5 `49c97b9136f730db05132226c29a1b55`） | `audit_artifact.py` PASS（41 文件 0 warning）；上传→预览→按授权直接 submit --confirm；`status=1`「审核中」、rejectReason 空 | 2026-12-28 14:20 |
 | 抖音小站 | ✅ 已投稿（审核中） | 抖音账号（CLI 已登录） | task_id `7724205745377610534`，app_id `tt84a1f21c1b89f32c21`，v0.0.1；https://creator.douyin.com/doubridge/?task_id=7724205745377610534 | Canvas 2D 适配（复用原剧情状态机，静音、云存档、Feed/Detail）；check 0 error；动作用例 A/B 双 DPR + 详情冷启动通过；首屏样式校验通过；门户确认协议并点击发布到抖音；status 回读 `publish_status=2`「已投稿」，published_at 2026-12-28T06:59:48.009Z | 2026-12-28 14:59 |
 | B站 Toy | ⏭️ 按用户要求不发布 | — | — | 2026-12-27 用户明确「B站 Toy 暂不发布任何游戏」：未适配、未登录、未授权、未提审 | — |
 | 其他 H5 平台（itch.io / 4399 / QQ 小游戏） | ➖ 不可用 | — | — | 本机无账号/CLI，未硬闯；微信小游戏按用户要求排除 | — |
 
 详细适配说明、验证与剩余风险见 `docs/PUBLISHING.md`。
+
+### 2026-12-29 22:10（北京时间）TapTap 开发者平台 H5 接入可选激励视频
+
+- 官方依据：`taptap-cli development docs --sources ads`、`development docs ads`、`development template ad-manager --dev-id 588792 --app-id 1225126 --runtime h5`；广告配置 `ad-config get` 回读 `status=active`、`selected_space_id=1065044`（广告位 `1065044` / `1065042`），`development integrate ads --check --app-id 1225126 --dev-id 588792` 返回 `ok:true`、`check_status=completed`、`can_generate_code=true`。
+- 接入范围：仅 TapTap 开发者平台 H5 包（`tools/taptap-platform-src/AdManager.js`、`tap-reward.js`、`tap-reward.css`，由 `tools/build-adapters.mjs` 注入）；标题页「每日提示 · 自愿看视频」+ 游戏内状态栏「提示」入口，先确认再拉起激励视频，只有 `isEnded === true` 才解锁当日额外线索；失败/取消/无 SDK 均有友好降级，不自动弹广告、不阻断主线、不伪造系统弹窗；主版本、TapTap Play、小红书、抖音不含广告代码。
+- 包体与开关：`publish/taptap-platform/endless-h5.zip` 1,376,305 B，sha256 `5758f2cac98cbb908a4cbe848d1bc20c62942c2e45c72162a83956b925becd62`，43 项；上传 `h5VersionId=1055619`/`h5PackageId=418633`/`artifactId=474001`；`select-package` 绑定 main 槽位 `1025916→1055619`；`miniapp_ad_enabled` 从 `false` 经 dry-run/--yes 改为 `true` 并回读（revision 1617826）。
+- 预检/提审：`precheck-review` passed（blockers=[]，1 warning `QUALIFICATION_FACTS_UNCONFIRMED`）；`submit-review --yes` 仍被 422「发布额度不足：滚动 168 小时最多首次发布 10 款」拒绝，`log_id=d403800e-d8bf-45a2-ad94-5f72fc7f0d8d`，版本仍为 draft、未上线、线上无收益。
+- 本地验证：`node tools/verify-adapters.mjs` 6/6 PASS；`node tools/verify-tap-reward.mjs` 4/4 PASS（无 SDK 降级、提前关闭不发奖、完整观看发奖、错误降级）；`node tests/audit.mjs` issues=[]。
+- 回执留档：`publish/taptap-platform/receipts/` 下 `upload-h5-ads*.json`、`select-package-ads*.json`、`module-package-ads-before/after.json`、`save-ads*.json`、`integrate-ads-check.json`、`precheck-ads.json`、`submit-ads.json`、`analyze-status-ads.json`。
